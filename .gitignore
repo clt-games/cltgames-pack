@@ -1,0 +1,7 @@
+# segredos e binários nunca vão para o repositório
+.env
+*.env
+*.jar
+*.zip
+packwiz.json
+.DS_Store

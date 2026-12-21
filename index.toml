@@ -171,6 +171,11 @@ hash = "a9ce60f4fc38dd4fd81850cf6cd6dbd4edff9b4d412873baf46f137ced10a4ea"
 metafile = true
 
 [[files]]
+file = "mods/nanite-library.pw.toml"
+hash = "623793e747144f651336b62b2bccbd8a21284e7a1a94a3757c352a4d7eea9133"
+metafile = true
+
+[[files]]
 file = "mods/not-enough-animations.pw.toml"
 hash = "2939a5645884f0baeaa5fab18796345ef38146e745c61d9fda3826242cabd0e1"
 metafile = true

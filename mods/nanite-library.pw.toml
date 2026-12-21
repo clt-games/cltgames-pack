@@ -1,0 +1,13 @@
+name = "Nanite Library"
+filename = "nanite-library-fabric-26.4.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xSlNcCOe/versions/UBcJoyA4/nanite-library-fabric-26.4.0.1.jar"
+hash-format = "sha512"
+hash = "ab38f62184acec21aa807956207893768c7c42d45e9f778dbd4a780c733a025ed1e7be664abea5bc669fd31e155cbe0758b7b9b63dc61ed975df85fe9625e2a4"
+
+[update]
+[update.modrinth]
+mod-id = "xSlNcCOe"
+version = "UBcJoyA4"

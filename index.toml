@@ -81,6 +81,11 @@ hash = "b3bf063199b59d1ba40663f913944ecea0c06d0f51403685c75f86ea712a9e32"
 metafile = true
 
 [[files]]
+file = "mods/essential-commands.pw.toml"
+hash = "487cdc79e2daf7dce53f2c3eaed51a714f487259fd1f562b0b5f8fea54c81db7"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "dba3b233ae8f967a94f5a3a0db984cbb8f5e6322aed789a4cc26654377c781d3"
 metafile = true

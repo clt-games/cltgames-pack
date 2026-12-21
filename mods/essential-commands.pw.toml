@@ -1,0 +1,13 @@
+name = "Essential Commands"
+filename = "essential_commands-0.43.0-mc26.4.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/6VdDUivB/versions/PGq3pHyP/essential_commands-0.43.0-mc26.4.jar"
+hash-format = "sha512"
+hash = "c9c5d44ccd7d33ba1e61ab3790a07c594a00586599dbebc370f396c74a85c68ff2391e77245a6b7c3d8c17c9fd4224be06acdc672bd678d9c73315e77f420533"
+
+[update]
+[update.modrinth]
+mod-id = "6VdDUivB"
+version = "PGq3pHyP"

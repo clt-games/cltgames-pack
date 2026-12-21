@@ -211,6 +211,11 @@ hash = "5c0e98a448107ea40787cad89ca66320d493999b7a4820b2b2c1712f81074aed"
 metafile = true
 
 [[files]]
+file = "mods/spark.pw.toml"
+hash = "407e60e79ea2152ad93c6ac519d41b76f5363a86a6f6853dc2d5874411b86ca0"
+metafile = true
+
+[[files]]
 file = "mods/terrablender.pw.toml"
 hash = "1607daf77231010071c59c653e7df5b6734ec7df366c8517f3f435e5b78b8650"
 metafile = true

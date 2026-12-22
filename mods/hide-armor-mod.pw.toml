@@ -1,0 +1,13 @@
+name = "Hide Your Armor"
+filename = "HideYourArmor-1.8.2+mc26.4-universal.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/htFd9eMF/versions/waRJlZfJ/HideYourArmor-1.8.2%2Bmc26.4-universal.jar"
+hash-format = "sha512"
+hash = "860f271a00b622da30d8232087791ba210c53a77c54d39d835eaef6da55f4418feeee73c586a3563e27979aa8242b167c8d6425a2c8aa8761118431a53d7ba68"
+
+[update]
+[update.modrinth]
+mod-id = "htFd9eMF"
+version = "waRJlZfJ"

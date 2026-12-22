@@ -126,6 +126,11 @@ hash = "27eaf98c2a270a52c1ff5dce9cf4e2fde31e318d8e752916244dd037d00f152b"
 metafile = true
 
 [[files]]
+file = "mods/hide-armor-mod.pw.toml"
+hash = "1a149b81b4f68bb7609828a15442e8fe90cda55781d091c5ae898922fd056406"
+metafile = true
+
+[[files]]
 file = "mods/inventory-profiles-next.pw.toml"
 hash = "707219967d999d9bbfcdc62e7999f4eb6967f517d00a4ac9f2a1bf3cd81a5952"
 metafile = true

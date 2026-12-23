@@ -1,0 +1,13 @@
+name = "Migzu's HandyPhone"
+filename = "handyphone-1.8.2-fabric-26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8r8H1yFB/versions/Ormcg41U/handyphone-1.8.2-fabric-26.4.jar"
+hash-format = "sha512"
+hash = "8c6aa0b14a8f18facd74a723c11b112d65648c2ce82626d3e22586daeddc560c8dc132fdf7fa2fbe47655f0b9a2878fdd2916c87f9987ae7425fb2e1b27adf93"
+
+[update]
+[update.modrinth]
+mod-id = "8r8H1yFB"
+version = "Ormcg41U"
